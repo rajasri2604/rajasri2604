@@ -27,7 +27,7 @@
 ## 📌 About Me
 
 🎓 I’m currently pursuing **B.E. in Computer Science and Engineering** at **PSNA College of Engineering and Technology**, Tamil Nadu.  
-📈 CGPA: **9.49** (Till 4th Semester)  
+📈 CGPA: **9.51** (Till 5th Semester)  
 🌐 Member of **Google Developer Students Club (GDSC)** and **IEEE Explorer**  
 🚀 Passionate about building robust, scalable web apps and solving real-world problems with tech.  
 🤝 Eager to join innovative teams and contribute to meaningful projects.
@@ -46,6 +46,9 @@
 
 | 💡 Project | 🛠 Tech Stack | 📝 Description |
 |-----------|--------------|----------------|
+|  **Travelling Journeo Website** | ReactJS, TailwindCSS, NodeJS, ExpressJS, MonogoDB | MERN STACK |
+|  **Student Certificate Validation** | Blockchain | Security validation |
+|  **Skin Disease Detection using image processing** | AIML, PHP, HTML, CSS  | SKIN CARE |
 | 🌼 **Online Flower Shop** | HTML, CSS, JS | E-commerce styled landing page |
 | 🎵 **Music Player Website** | ReactJS, TailwindCSS | Responsive UI for audio playback |
 | 📚 **Online Book Store** | PHP, MySQL | DB-integrated bookstore |
