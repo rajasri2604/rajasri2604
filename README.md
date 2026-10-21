@@ -27,7 +27,7 @@
 ## 📌 About Me
 
 🎓 I’m currently pursuing **B.E. in Computer Science and Engineering** at **PSNA College of Engineering and Technology**, Tamil Nadu.  
-📈 CGPA: **9.51** (Till 5th Semester)  
+📈 CGPA: **9.51** 
 🌐 Member of **Google Developer Students Club (GDSC)** and **IEEE Explorer**  
 🚀 Passionate about building robust, scalable web apps and solving real-world problems with tech.  
 🤝 Eager to join innovative teams and contribute to meaningful projects.
