@@ -65,6 +65,7 @@
 | **Personal Portfolio Website** | React.js, Tailwind CSS, JavaScript | Responsive portfolio website showcasing my skills and projects. |
 | **Music Player Website** | React.js, JavaScript, Bootstrap | Interactive music player website with a responsive interface. |
 | **Student Management System** | Java, Spring Boot | Student management application developed using Java and Spring Boot. |
+| **AI Powered Job Resume Analyzer** | Python, LLM, RAG | AI-powered resume analyzer using Python with Large Language Models and Retrieval-Augmented Generation. |
 
 ---
 
@@ -128,6 +129,9 @@
 - AWS Academy – Cloud Foundations.
 - NPTEL – Java.
 - Udemy – Mastering JavaScript and ReactJS (2025).
+- Oracle Agentic AI Certified Foundations Associate (2026).
+- CII Foundational Course on Applied Machine Learning and AI (2026).
+- Wipro Java Full Stack Development.
 
 ---
 
